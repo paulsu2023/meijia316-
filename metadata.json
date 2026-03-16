@@ -1,0 +1,5 @@
+{
+  "name": "美甲-部署",
+  "description": "基于Gemini 3.0 Pro的智能美甲穿戴与识别系统，提供高端虚拟试戴体验。",
+  "requestFramePermissions": []
+}
